@@ -329,27 +329,50 @@ const curriculum = {
    2025: {
     "First Year": {
       1: [
-  makeSubject("Differential Calculus And Linear Algebra: CV Stream", "1BMATC101", 4),
-  makeSubject("Differential Calculus And Linear Algebra: EEE stream", "1BMATE101", 4),
-  makeSubject("Differential Calculus and Linear Algebra: ME Stream", "1BMATM101", 4),
-  makeSubject("Calculus and Linear Algebra: CSE Stream", "1BMATS101", 4),
-  makeSubject("PYTHON PROGRAMMING", "1BPLC105B-205B", 4),
-  makeSubject("INTRODUCTION TO C PROGRAMMING", "1BPLC205E-105E", 4),
-  makeSubject("Introduction to AI and its Applications", "1BAIA103", 3),
+ 
+  makeSubject(" Mathematics -I", "1BMATE101", 4),
+  makeSubject("  Applied Mathematics -II", "1BMATE101", 4),
+  makeSubject("  Applied Mathematics -I", "1BMATC101/1BMATM101", 4),
+ 
+ 
   makeSubject("Computer Aided Engineering and Drawing", "1BCEDS103", 3),
-  makeSubject("Applied Chemistry for Emerging Electronics and Futuristic Devices (EEE ECE)", "1BCHEE102-202", 3),
-  makeSubject("Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems (ME)", "1BCHEM102-202", 3),
-  makeSubject("Applied Chemistry for Smart Systems (CSE)", "1BCHES102-202", 3),
-  makeSubject("Programming in C", "1BEIT105", 3),
-  makeSubject("Building Sciences & Mechanics", "1BESC104A-204A", 3),
+ 
+  makeSubject("Applied Physics", "1BPHEC102-202", 3),
+  makeSubject("Soft Skills", "1BSKS106", 3),
+  makeSubject("Fundamentals of Electronics & Communication Lab", "1BECEL107-107", 3),
+  makeSubject("Fundamentals of Electronics & Communication (FEC)", "1BECE105-205", 3),
   makeSubject("Introduction to Electrical Engineering", "1BESC104B-204B", 3),
-  makeSubject("Introduction to Electronics & Communication Engineering", "1BESC104C-204C", 3),
-  makeSubject("Introduction to Mechanical Engineering", "1BESC104D-204D", 3),
+  makeSubject("Engineering Mechanics  ", "1BCIV105", 3),
+  makeSubject(" Elements of Mechanical Engineering  ", "1BEME105", 3),
   makeSubject("Quantum Physics and Applications (CSE stream)", "1BPHYS102-202", 3),
-  makeSubject("Problem Solving Through Programming", "1BPSP105", 3),
+  makeSubject("Mechanics and Materials Lab", "1BMEML107", 3),
+  makeSubject("Elements of Mechanical Engineering Lab ", "1BEMEL107 ",1),
   makeSubject("Balake Kannada", "1BKBK109", 1),
   makeSubject("Samskrutika Kannada", "1BKSK109", 1)
 ],
+
+  2: [
+
+  makeSubject("Calculus and Linear Algebra: CSE Stream", "1BMATS101", 4),
+  makeSubject("PYTHON PROGRAMMING", "1BPLC105B-205B", 4),
+  
+  makeSubject("Introduction to AI and its Applications", "1BAIA103", 3),
+  
+  makeSubject("Applied Chemistry for Emerging Electronics and Futuristic Devices (EEE ECE)", "1BCHEE102-202", 3),
+  makeSubject("Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems (ME)", "1BCHEM102-202", 3),
+  makeSubject("Applied Chemistry for Smart Systems (CSE)", "1BCHES102-202", 3),
+  makeSubject("PYTHON Lab", "1BPLC105B-205B", 4),
+  makeSubject("Artificial Intelligence Lab", "1BAIA103", 3),
+  makeSubject("Building Sciences & Mechanics", "1BESC104A-204A", 3),
+  makeSubject("Chemistry Lab", "1BCHES102-202", 3),
+  makeSubject("Applied Mathematics -I", "1BMATS101-201", 3),
+  
+  
+  makeSubject("Problem Solving Through Programming", "1BPSP105", 3),
+  makeSubject("Communication Skills", "1BENG106", 1),
+  makeSubject("Indian Constitution & engineering(IC)", "1BICO107", 1)
+]
+
     },
 
     CSE: {
